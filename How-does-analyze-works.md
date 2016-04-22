@@ -8,10 +8,3 @@ Each of type create below javascript file.
 - audio   => report_audio.js
 
 Javascript file include information of all assets.
-
-
-#How to view analysis result
-![](https://wotakuro.github.io/AssetsReporter/wiki_image/ReportView.png)
-
-Each html file import result.
-Process of showing result is in html file(script tag). 
