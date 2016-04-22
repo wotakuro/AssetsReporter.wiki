@@ -1,1 +1,1 @@
-Welcome to the AssetsReporter wiki!
+This wiki is for development
